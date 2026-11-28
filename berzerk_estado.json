@@ -997,8 +997,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/camiseta-dryfit-poliamida-tech-running-verde-symbol",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-DRYFIT-POLIAMIDA-BERZERK-ALPHACO-VERDE.png?v=1790258745"
     },
     "9070750564520": {
@@ -1069,8 +1069,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/poliamida-tech-running-marinho-symbol",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/drytech_marinho.jpg?v=1769040941"
     },
     "9524570423464": {
@@ -1177,8 +1177,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-kurabu",
       "preco": "57.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1784731773163-a4rl38_244dac95-17ae-4e5a-ad8a-856d7c67e5b8.jpg?v=1786967534"
     },
     "9554137710760": {
@@ -1385,7 +1385,7 @@
       "url": "https://berzerk.com.br/products/oversized-fight-club",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "GG",
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fightclubcostas.jpg?v=1787079692"
     },
     "9524596834472": {
@@ -1448,7 +1448,7 @@
       "url": "https://berzerk.com.br/products/poliamida-tech-running-preta-lettering",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lettering_2518a541-66f9-4107-aa98-52ba0a9af6d8.png?v=1788198747"
     },
     "9495165993128": {
@@ -1582,8 +1582,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-vape-proteic",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Vape_costas.png?v=1779372834"
     },
     "9408663552168": {
@@ -1636,8 +1636,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-roxa-dragon-biceps",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-BERZERK-COR-DRAGAO_ROXO_C_ESTAMPA_DRAON_BICEPS.png?v=1791555106"
     },
     "9270014804136": {
