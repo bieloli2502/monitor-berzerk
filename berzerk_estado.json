@@ -448,8 +448,8 @@
       "categoria": "MOLETOM",
       "url": "https://berzerk.com.br/products/bermuda-moletom-premium-surpresa",
       "preco": "29.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BERMUDA5_b8d0ec6a-ec13-4ac9-929b-7b4c419ccff1.jpg?v=1768261159"
     },
     "9470770380968": {
@@ -458,7 +458,7 @@
       "url": "https://berzerk.com.br/products/regata-surpresa",
       "preco": "39.90",
       "disponivel": true,
-      "tamanhos": "P",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1781270111095-3vvmjr.png?v=1781270170"
     },
     "9553868914856": {
@@ -466,8 +466,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/cropped-oversized-surpresa",
       "preco": "29.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Surpresa.png?v=1787765081"
     },
     "15504600039592": {
