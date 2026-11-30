@@ -128,6 +128,24 @@
     }
   },
   "geral": {
+    "9635586965672": {
+      "titulo": "Oversized - Kensei",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-kensei",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kensei1_jpg.jpg?v=1793511942"
+    },
+    "8570483376296": {
+      "titulo": "Oversized - MYTH",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/casemiseta-oversized-berzerk-preta-myth",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-PRETA-BERZERK-MYTH.jpg?v=1789001047"
+    },
     "9615437398184": {
       "titulo": "Oversized - Ashura",
       "categoria": "Oversized",
