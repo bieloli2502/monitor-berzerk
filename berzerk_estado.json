@@ -386,7 +386,7 @@
       "url": "https://berzerk.com.br/products/bermuda-moletom-premium-surpresa",
       "preco": "29.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG",
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BERMUDA5_b8d0ec6a-ec13-4ac9-929b-7b4c419ccff1.jpg?v=1768261159"
     },
     "9470770380968": {
@@ -1150,8 +1150,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/poliamida-tech-running-preta-lettering",
       "preco": "79.90",
-      "disponivel": true,
-      "tamanhos": "M, G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lettering_2518a541-66f9-4107-aa98-52ba0a9af6d8.png?v=1788198747"
     },
     "9495165993128": {
