@@ -476,7 +476,7 @@
       "url": "https://berzerk.com.br/products/oversized-supresa",
       "preco": "39.90",
       "disponivel": true,
-      "tamanhos": "G, XG",
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1779131826414-hy66id.png?v=1779131835"
     },
     "15442076500136": {
@@ -1105,8 +1105,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-fight-club",
       "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fightclubcostas.jpg?v=1787079692"
     },
     "9524596834472": {
@@ -1285,8 +1285,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-roxa-dragon-biceps",
       "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-BERZERK-COR-DRAGAO_ROXO_C_ESTAMPA_DRAON_BICEPS.png?v=1791555106"
     },
     "9270014804136": {
