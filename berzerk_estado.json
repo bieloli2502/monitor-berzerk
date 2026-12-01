@@ -268,8 +268,8 @@
       "categoria": "oversized",
       "url": "https://berzerk.com.br/products/oversized-rick-and-morty-morty",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Mortynew.png?v=1795704323"
     },
     "15519700123816": {
@@ -421,8 +421,8 @@
       "categoria": "Camiseta Egípcio Premium",
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-petroleo",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/EGIVERDE2.png?v=1794594482"
     },
     "15519422841000": {
@@ -431,7 +431,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-grafite",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/EGICHUMBO.png?v=1794594393"
     },
     "9572602478760": {
@@ -601,8 +601,8 @@
       "categoria": "Camiseta Egípcio Premium",
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-off-white",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57.jpg?v=1793640226"
     },
     "15471963603112": {
@@ -610,8 +610,8 @@
       "categoria": "Camiseta Egípcio Premium",
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-marinho",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.58.jpg?v=1793640245"
     },
     "15471962620072": {
@@ -619,8 +619,8 @@
       "categoria": "Camiseta Egípcio Premium",
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-preto",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57_1_c8498588-34b0-429a-8e5f-0680143ab17f.jpg?v=1793640189"
     },
     "9625374163112": {
