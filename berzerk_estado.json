@@ -826,8 +826,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/camiseta-dryfit-poliamida-tech-running-verde-symbol",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-DRYFIT-POLIAMIDA-BERZERK-ALPHACO-VERDE.png?v=1790258745"
     },
     "9070750564520": {
@@ -1258,8 +1258,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/poliamida-tech-running-marrom",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-marrom.png?v=1789757827"
     },
     "9458911248552": {
@@ -1276,8 +1276,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/poliamida-tech-running-cinza-symbol",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-cinza.png?v=1789757679"
     },
     "9300478001320": {
