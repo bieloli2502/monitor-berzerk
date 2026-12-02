@@ -1249,8 +1249,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-vape-proteic",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Vape_costas.png?v=1779372834"
     },
     "9308955312296": {
