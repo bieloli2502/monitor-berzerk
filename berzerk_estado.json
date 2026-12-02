@@ -200,6 +200,33 @@
     }
   },
   "geral": {
+    "9499657568424": {
+      "titulo": "Bermuda Moletom - Preto",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/bermuda-moletom-preto",
+      "preco": "89.90",
+      "disponivel": true,
+      "tamanhos": "G",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BERMUDAPRETA_jpg.jpg?v=1786471234"
+    },
+    "9499355283624": {
+      "titulo": "Bermuda Moletom - Marinho",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/bermuda-moletom-marinho",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "p, G, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BERMUDAMARINHO_jpg.jpg?v=1786459525"
+    },
+    "15519418187944": {
+      "titulo": "camiseta Egípcio Premium - Militar",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-militar",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/EGIVERDE1.png?v=1794594376"
+    },
     "15470959362216": {
       "titulo": "Short Dry Fit 2 em 1 - Compressão - Azul França - Symbol",
       "categoria": "Geral",
@@ -208,6 +235,15 @@
       "disponivel": true,
       "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image-1793488364201.png?v=1793491579"
+    },
+    "15470959198376": {
+      "titulo": "Short Dry Fit 2 em 1 - Compressão - Chumbo - Symbol",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/short-dry-fit-2-em-1-compressao-preto-logo-3",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image-1793488353193.png?v=1793491579"
     },
     "15470958805160": {
       "titulo": "Short Dry Fit 2 em 1 - Compressão - Preto - Logo",
@@ -227,6 +263,15 @@
       "tamanhos": "P, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lifestile_jpg.jpg?v=1793494523"
     },
+    "15425732640936": {
+      "titulo": "Oversized - Against The ODDS",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-against-the-odds",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/odds_jpg_a06b68b5-0d7e-403d-ac9c-9e377ff74ed5.jpg?v=1793502956"
+    },
     "15399221657768": {
       "titulo": "Oversized - Tokyo",
       "categoria": "Geral",
@@ -235,6 +280,24 @@
       "disponivel": true,
       "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/AKIRAC_d818c943-35c8-4dc0-a8be-794493f36450.png?v=1795090393"
+    },
+    "10309378506920": {
+      "titulo": "Oversized - Bushin",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-bushin",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/bushin_jpg.jpg?v=1793511959"
+    },
+    "10308824203432": {
+      "titulo": "Oversized - arnold",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-new-arnold",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtBerzerkroxoescurocomasas.png?v=1790957892"
     },
     "10306521333928": {
       "titulo": "Oversized - Signature",
