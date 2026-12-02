@@ -1502,7 +1502,7 @@
       "url": "https://berzerk.com.br/products/oversized-raze-copia",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-MASCULINA-RESSURECTED-BERZERK-COSTAS.jpg?v=1791845486"
     },
     "9533025058984": {
@@ -1708,8 +1708,8 @@
       "categoria": "regata",
       "url": "https://berzerk.com.br/products/regata-canelada-preta",
       "preco": "34.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/f5253e2a-9d7c-4203-a69a-c0c7f7a43a9b.png?v=1784039489"
     },
     "9483170480296": {
