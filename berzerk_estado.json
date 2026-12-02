@@ -863,7 +863,7 @@
       "url": "https://berzerk.com.br/products/oversized-darc",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/DARC2.jpg?v=1772109550"
     },
     "9457265737896": {
@@ -1043,7 +1043,7 @@
       "url": "https://berzerk.com.br/products/oversized-alfa",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1784232064930-7os1bc.png?v=1784232146"
     },
     "9572527669416": {
@@ -1097,7 +1097,7 @@
       "url": "https://berzerk.com.br/products/oversized-face",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "M, XG",
+      "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-Oversized-Face-preto.webp?v=1793123358"
     },
     "9532890284200": {
@@ -1169,7 +1169,7 @@
       "url": "https://berzerk.com.br/products/oversized-memento-mori",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/memori1.jpg?v=1785551201"
     },
     "9460739866792": {
@@ -1214,7 +1214,7 @@
       "url": "https://berzerk.com.br/products/oversized-blossom",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "XG",
+      "tamanhos": "G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/flor1.jpg?v=1783349039"
     },
     "9506534097064": {
