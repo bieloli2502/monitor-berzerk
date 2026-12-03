@@ -242,7 +242,7 @@
       "url": "https://berzerk.com.br/products/short-dry-fit-2-em-1-compressao-preto-logo-3",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image-1793488353193.png?v=1793491579"
     },
     "15470958805160": {
@@ -1321,8 +1321,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/camiseta-dryfit-poliamida-tech-running-verde-symbol",
       "preco": "79.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-DRYFIT-POLIAMIDA-BERZERK-ALPHACO-VERDE.png?v=1790258745"
     },
     "9070750564520": {
