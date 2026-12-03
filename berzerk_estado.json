@@ -51,7 +51,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-dragon-viking",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG, G3, G5",
+      "tamanhos": "P, M, G, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux3FRENTE.png?v=1788460949"
     },
     "9483145347240": {
@@ -340,8 +340,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-symbol-off-white",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OFFSYMBOLF.png?v=1792669771"
     },
     "9635788095656": {
@@ -503,7 +503,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-dragon-viking",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG, G3, G5",
+      "tamanhos": "P, M, G, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux3FRENTE.png?v=1788460949"
     },
     "9524574126248": {
