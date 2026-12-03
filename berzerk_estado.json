@@ -322,8 +322,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-shenlong",
       "preco": "74.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OFFSHENLC.png?v=1792669677"
     },
     "9635820830888": {
@@ -350,7 +350,7 @@
       "url": "https://berzerk.com.br/products/oversized-for-honor",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/HANYAPAINC_1.png?v=1792598814"
     },
     "9635588898984": {
@@ -584,7 +584,7 @@
       "url": "https://berzerk.com.br/products/oversized-kepp",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "M, GG",
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsApp_Image_2026-05-12_at_17.47.02.jpg?v=1778618858"
     },
     "8546875080872": {
@@ -1754,7 +1754,7 @@
       "url": "https://berzerk.com.br/products/poliamida-tech-running-marrom",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-marrom.png?v=1789757827"
     },
     "9458911248552": {
