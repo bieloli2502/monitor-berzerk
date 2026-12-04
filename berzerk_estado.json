@@ -511,8 +511,8 @@
       "categoria": "Oversized - Kitty",
       "url": "https://berzerk.com.br/products/oversized-kepp",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "GG",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsApp_Image_2026-05-12_at_17.47.02.jpg?v=1778618858"
     },
     "8546875080872": {
@@ -530,7 +530,7 @@
       "url": "https://berzerk.com.br/products/oversized-daruma",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783441664317-up0o0t.png?v=1783441691"
     },
     "15396120527016": {
