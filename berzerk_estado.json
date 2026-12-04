@@ -36,15 +36,6 @@
       "tamanhos": "P, G, GG, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux5FRENTE.png?v=1788461114"
     },
-    "9483144659112": {
-      "titulo": "Oversized - Rux - Ryu",
-      "categoria": "RUX",
-      "url": "https://berzerk.com.br/products/oversized-rux-tatsu",
-      "preco": "74.90",
-      "disponivel": true,
-      "tamanhos": "XXG",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD23COSTAS.png?v=1786671637"
-    },
     "9524577730728": {
       "titulo": "Oversized - Rux - Dragon Viking",
       "categoria": "RUX",
@@ -191,15 +182,6 @@
     }
   },
   "geral": {
-    "9499657568424": {
-      "titulo": "Bermuda Moletom - Preto",
-      "categoria": "Geral",
-      "url": "https://berzerk.com.br/products/bermuda-moletom-preto",
-      "preco": "89.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BERMUDAPRETA_jpg.jpg?v=1786471234"
-    },
     "15470959362216": {
       "titulo": "Short Dry Fit 2 em 1 - Compressão - Azul França - Symbol",
       "categoria": "Geral",
@@ -218,15 +200,6 @@
       "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image-1793488353193.png?v=1793491579"
     },
-    "15470958805160": {
-      "titulo": "Short Dry Fit 2 em 1 - Compressão - Preto - Logo",
-      "categoria": "Geral",
-      "url": "https://berzerk.com.br/products/short-dry-fit-2-em-1-compressao-preto-logo-1",
-      "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "P",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/8e40754a-bad6-479f-bdf3-0361ec64defd_21c25e6f-341a-44ff-b604-5ec208cd8023.jpg?v=1793491051"
-    },
     "15426068873384": {
       "titulo": "Oversized - Lifestyle",
       "categoria": "Oversized",
@@ -235,24 +208,6 @@
       "disponivel": true,
       "tamanhos": "P, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lifestile_jpg.jpg?v=1793494523"
-    },
-    "15425732640936": {
-      "titulo": "Oversized - Against The ODDS",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-against-the-odds",
-      "preco": "49.90",
-      "disponivel": true,
-      "tamanhos": "XG",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/odds_jpg_a06b68b5-0d7e-403d-ac9c-9e377ff74ed5.jpg?v=1793502956"
-    },
-    "15399221657768": {
-      "titulo": "Oversized - Tokyo",
-      "categoria": "Geral",
-      "url": "https://berzerk.com.br/products/oversized-tokyo",
-      "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "XG",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/AKIRAC_d818c943-35c8-4dc0-a8be-794493f36450.png?v=1795090393"
     },
     "10308824203432": {
       "titulo": "Oversized - arnold",
@@ -263,15 +218,6 @@
       "tamanhos": "P, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtBerzerkroxoescurocomasas.png?v=1790957892"
     },
-    "10306521333928": {
-      "titulo": "Oversized - Signature",
-      "categoria": "Geral",
-      "url": "https://berzerk.com.br/products/oversized-signature",
-      "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BZKBLUEFV2.png?v=1792434012"
-    },
     "9635820830888": {
       "titulo": "Oversized - Vegetta",
       "categoria": "Geral",
@@ -281,15 +227,6 @@
       "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OFFVEGETAC.png?v=1792669919"
     },
-    "9635788095656": {
-      "titulo": "Oversized - For Honor",
-      "categoria": "Geral",
-      "url": "https://berzerk.com.br/products/oversized-for-honor",
-      "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/HANYAPAINC_1.png?v=1792598814"
-    },
     "9635588898984": {
       "titulo": "Oversized - parasyte",
       "categoria": "Geral",
@@ -298,24 +235,6 @@
       "disponivel": true,
       "tamanhos": "P, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/parasyte1_jpg.jpg?v=1792168743"
-    },
-    "9625369772200": {
-      "titulo": "Oversized - Pizza",
-      "categoria": "Geral",
-      "url": "https://berzerk.com.br/products/oversized-pizzanova",
-      "preco": "54.90",
-      "disponivel": true,
-      "tamanhos": "P",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtpretoBULKINGSEASON.png?v=1791394509"
-    },
-    "9615436644520": {
-      "titulo": "Oversized - Cheat Death",
-      "categoria": "oversizeds",
-      "url": "https://berzerk.com.br/products/oversized-cheat-death",
-      "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "P",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1789135123587-maot3q_1.jpg?v=1790792693"
     },
     "9578824564904": {
       "titulo": "Oversized - Excuses",
@@ -334,24 +253,6 @@
       "disponivel": true,
       "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ComamfrutasMockup.jpg?v=1787142408"
-    },
-    "9552917430440": {
-      "titulo": "Oversized - Prince",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-prince",
-      "preco": "89.90",
-      "disponivel": true,
-      "tamanhos": "P",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1785783579676-goh8qq.webp?v=1785783597"
-    },
-    "9552862806184": {
-      "titulo": "Oversized - Symbol - Pink",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-symbol-pink",
-      "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "G",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/pink_jpg.jpg?v=1793497482"
     },
     "9545114419368": {
       "titulo": "Oversized - Dohyo",
@@ -380,24 +281,6 @@
       "tamanhos": "GG, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux13COSTAS.png?v=1788460552"
     },
-    "9540025221288": {
-      "titulo": "Oversized - Symbol - Infinity",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-symbol-infinity",
-      "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "P",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/symbol_azul_placid_jpg.jpg?v=1793497448"
-    },
-    "9540021551272": {
-      "titulo": "Oversized - Symbol - Verde Mata",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-symbol-verde-mata",
-      "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "P",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/symbol_verde_jpg.jpg?v=1793497448"
-    },
     "9539894739112": {
       "titulo": "Oversized - ODDS",
       "categoria": "Oversized",
@@ -406,15 +289,6 @@
       "disponivel": true,
       "tamanhos": "P, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/oddscostas.jpg?v=1787141514"
-    },
-    "9524623671464": {
-      "titulo": "Oversized - Akane",
-      "categoria": "oversizeds",
-      "url": "https://berzerk.com.br/products/oversized-akane",
-      "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "P",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/geisha_vinho.jpg?v=1788527420"
     },
     "9524619706536": {
       "titulo": "Oversized - Akaza",
@@ -452,15 +326,6 @@
       "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783534119185-c24nhf.jpg?v=1783534142"
     },
-    "9494992781480": {
-      "titulo": "Oversized - Mecha Viking",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-mecha-viking",
-      "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "P, GG",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MECHA_1_1832acb3-f8fa-428d-98f5-7d74409ea19b.png?v=1785353387"
-    },
     "9483145445544": {
       "titulo": "Oversized - Rux -Dragon Tattoo Flash",
       "categoria": "RUX",
@@ -488,15 +353,6 @@
       "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD210FRENTE.png?v=1786671627"
     },
-    "9483144659112": {
-      "titulo": "Oversized - Rux - Ryu",
-      "categoria": "RUX",
-      "url": "https://berzerk.com.br/products/oversized-rux-tatsu",
-      "preco": "74.90",
-      "disponivel": true,
-      "tamanhos": "XXG",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD23COSTAS.png?v=1786671637"
-    },
     "9483144396968": {
       "titulo": "Oversized - Rux - Pressure Privilegie",
       "categoria": "RUX",
@@ -505,15 +361,6 @@
       "disponivel": true,
       "tamanhos": "P, M, XG, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD28COSTAS.png?v=1786671660"
-    },
-    "9433113591976": {
-      "titulo": "Oversized - Hello Kitty - Keep",
-      "categoria": "Oversized - Kitty",
-      "url": "https://berzerk.com.br/products/oversized-kepp",
-      "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsApp_Image_2026-05-12_at_17.47.02.jpg?v=1778618858"
     },
     "8546875080872": {
       "titulo": "Oversized - Olympia",
@@ -956,15 +803,6 @@
       "tamanhos": "P, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57.jpg?v=1793640226"
     },
-    "15471963603112": {
-      "titulo": "Camiseta Egípcio Premium - Marinho",
-      "categoria": "Camiseta Egípcio Premium",
-      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-marinho",
-      "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.58.jpg?v=1793640245"
-    },
     "15471962620072": {
       "titulo": "Camiseta Egípcio Premium - Preto",
       "categoria": "Camiseta Egípcio Premium",
@@ -1009,15 +847,6 @@
       "disponivel": true,
       "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/arte_redimensionada_1576x2048_1.png?v=1793557991"
-    },
-    "9532937109672": {
-      "titulo": "Oversized - Gueixa",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-gueixa",
-      "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "GG",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/GueixaJP.jpg?v=1787140126"
     },
     "15426070544552": {
       "titulo": "Oversized - Ember",
@@ -1154,15 +983,6 @@
       "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image_5.jpg?v=1788526735"
     },
-    "9495373152424": {
-      "titulo": "Oversized - TokyoDestroy",
-      "categoria": "oversizeds",
-      "url": "https://berzerk.com.br/products/oversized-tokyodestroy",
-      "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/TOKYODESTROY1.jpg?v=1783512984"
-    },
     "9070750564520": {
       "titulo": "Oversized - Yakuza",
       "categoria": "oversizeds",
@@ -1180,15 +1000,6 @@
       "disponivel": true,
       "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783427120419-cxg8it.jpg?v=1783427148"
-    },
-    "9321247277224": {
-      "titulo": "Oversized - Darc",
-      "categoria": "oversizeds",
-      "url": "https://berzerk.com.br/products/oversized-darc",
-      "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "M",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/DARC2.jpg?v=1772109550"
     },
     "9457265737896": {
       "titulo": "Oversized -  strenght bear",
