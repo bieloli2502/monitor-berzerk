@@ -295,8 +295,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-akaza",
       "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/akaza_correcao.jpg?v=1789495356"
     },
     "9524577730728": {
