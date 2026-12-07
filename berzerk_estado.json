@@ -59,8 +59,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-cyberpunk",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "G3",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux1COSTAS_aa4c0ebf-4c6f-4668-ab1c-79f58f597483.png?v=1788527246"
     },
     "9540098359464": {
@@ -159,7 +159,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "9603191472296": {
@@ -313,8 +313,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-cyberpunk",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "G3",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux1COSTAS_aa4c0ebf-4c6f-4668-ab1c-79f58f597483.png?v=1788527246"
     },
     "9496734662824": {
@@ -683,7 +683,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "9321244098728": {
