@@ -529,8 +529,8 @@
       "categoria": "oversized",
       "url": "https://berzerk.com.br/products/oversized-rick-and-morty-portal",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/2bce3c37-66da-46d5-b3c5-450fa5b5d9cf.png?v=1795637106"
     },
     "15519535562920": {
@@ -980,7 +980,7 @@
       "url": "https://berzerk.com.br/products/oversized-baki",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image_5.jpg?v=1788526735"
     },
     "9070750564520": {
