@@ -187,8 +187,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/short-dry-fit-2-em-1-compressao-preto-logo-4",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image-1793488364201.png?v=1793491579"
     },
     "15470959198376": {
@@ -935,7 +935,7 @@
       "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-zeus",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/zeus1_jpg.jpg?v=1793503000"
     },
     "9603191472296": {
@@ -1097,7 +1097,7 @@
       "url": "https://berzerk.com.br/products/oversized-geisha",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1778600391731-jxmjf3.jpg?v=1778600405"
     },
     "9322348839080": {
@@ -1124,7 +1124,7 @@
       "url": "https://berzerk.com.br/products/oversized-raze-copia",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-MASCULINA-RESSURECTED-BERZERK-COSTAS.jpg?v=1791845486"
     },
     "9533025058984": {
