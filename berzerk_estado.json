@@ -800,7 +800,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-off-white",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, GG",
+      "tamanhos": "P, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57.jpg?v=1793640226"
     },
     "15471962620072": {
@@ -809,7 +809,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-preto",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57_1_c8498588-34b0-429a-8e5f-0680143ab17f.jpg?v=1793640189"
     },
     "9625374163112": {
@@ -1366,8 +1366,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-preto-symbol",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-preto.png?v=1789757962"
     },
     "8474240811176": {
