@@ -602,7 +602,7 @@
       "url": "https://berzerk.com.br/products/regata-freaky-x-bzk",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "GG, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ffre.png?v=1795005111"
     },
     "15504608886952": {
@@ -818,7 +818,7 @@
       "url": "https://berzerk.com.br/products/camiseta-oversized-masculina-preta-lettering",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-oversized-masculina-preta-berzerk.png?v=1790952159"
     },
     "15426067726504": {
@@ -872,7 +872,7 @@
       "url": "https://berzerk.com.br/products/oversized-wing",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/wings_jpg.jpg?v=1793503124"
     },
     "15425758101672": {
@@ -881,7 +881,7 @@
       "url": "https://berzerk.com.br/products/oversized-rising",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/rising_jpg.jpg?v=1793494800"
     },
     "15396688232616": {
@@ -1061,7 +1061,7 @@
       "url": "https://berzerk.com.br/products/short-movement-surpresa",
       "preco": "29.90",
       "disponivel": true,
-      "tamanhos": "P",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/movesurpresa.jpg?v=1764039019"
     },
     "9494987374760": {
