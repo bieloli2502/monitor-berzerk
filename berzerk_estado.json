@@ -700,8 +700,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-supresa",
       "preco": "39.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1779131826414-hy66id.png?v=1779131835"
     },
     "15442076500136": {
@@ -728,7 +728,7 @@
       "url": "https://berzerk.com.br/products/oversizezd-hk-kuromi-racing",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/02eef03f-0c27-4b1c-9e0f-cd375d8318aa.png?v=1794309702"
     },
     "9572601692328": {
@@ -809,7 +809,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-preto",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57_1_c8498588-34b0-429a-8e5f-0680143ab17f.jpg?v=1793640189"
     },
     "9625374163112": {
@@ -827,7 +827,7 @@
       "url": "https://berzerk.com.br/products/oversized-worlds",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/arte_redimensionada_1576x2048_3.png?v=1793559791"
     },
     "15426045378728": {
@@ -890,7 +890,7 @@
       "url": "https://berzerk.com.br/products/oversized-old-school-bodybuilding",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790787128637-evy3ru.jpg?v=1790787138"
     },
     "15470959001768": {
@@ -989,7 +989,7 @@
       "url": "https://berzerk.com.br/products/oversized-gang",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "PP, P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/JAPA1.jpg?v=1754528876"
     },
     "9495057858728": {
@@ -1313,7 +1313,7 @@
       "url": "https://berzerk.com.br/products/regata-canelada-preta",
       "preco": "34.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/f5253e2a-9d7c-4203-a69a-c0c7f7a43a9b.png?v=1784039489"
     },
     "9483170480296": {
@@ -1322,7 +1322,7 @@
       "url": "https://berzerk.com.br/products/oversized-lift-club",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lift1.jpg?v=1784215254"
     },
     "9466544554152": {
