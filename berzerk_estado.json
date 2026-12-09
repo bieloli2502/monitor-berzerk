@@ -214,8 +214,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-new-arnold",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtBerzerkroxoescurocomasas.png?v=1790957892"
     },
     "9635820830888": {
@@ -223,8 +223,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-vegetta",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OFFVEGETAC.png?v=1792669919"
     },
     "9635588898984": {
@@ -251,7 +251,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-akuma",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ComamfrutasMockup.jpg?v=1787142408"
     },
     "9545114419368": {
@@ -295,8 +295,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-akaza",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/akaza_correcao.jpg?v=1789495356"
     },
     "9524577730728": {
@@ -367,8 +367,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-olympia",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OLYMPIACOSTAS.jpg?v=1765049164"
     },
     "9495248240808": {
@@ -385,8 +385,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/moletom-oversized-fight-club",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MOLETOMTIGERC.png?v=1795089906"
     },
     "9635586965672": {
@@ -521,7 +521,7 @@
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-marinho",
       "preco": "89.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CALCAAZUL_3e54a495-ed75-4437-abc5-5456f0d87288.png?v=1795784547"
     },
     "15519700123816": {
