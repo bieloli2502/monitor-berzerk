@@ -87,7 +87,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9524582645928": {
@@ -168,7 +168,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-phantom",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1788490970773-kxn22b.jpg?v=1788490971"
     },
     "15457108099240": {
@@ -458,7 +458,7 @@
       "url": "https://berzerk.com.br/products/oversized-hk-car",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/43048f1e-c403-481a-b2e6-00e7707544be.png?v=1794309974"
     },
     "15439436349608": {
@@ -529,8 +529,8 @@
       "categoria": "oversized",
       "url": "https://berzerk.com.br/products/oversized-rick-and-morty-portal",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/2bce3c37-66da-46d5-b3c5-450fa5b5d9cf.png?v=1795637106"
     },
     "15519535562920": {
@@ -593,7 +593,7 @@
       "url": "https://berzerk.com.br/products/oversized-lettering-verde",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/a3b2658a-9456-49f2-97c9-e9b42860b4e7.png?v=1794424624"
     },
     "15488055640232": {
@@ -619,8 +619,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-atlas",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ATLAS_TRAS.png?v=1779208995"
     },
     "9470770380968": {
@@ -691,8 +691,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-bear",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/urso1.jpg?v=1772722444"
     },
     "9445509398696": {
@@ -764,7 +764,7 @@
       "url": "https://berzerk.com.br/products/oversizezd-ppg-him",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG",
+      "tamanhos": "P, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/HIM1_jpg.jpg?v=1793838737"
     },
     "15439356264616": {
@@ -773,7 +773,7 @@
       "url": "https://berzerk.com.br/products/oversized-ppg-blossom",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/LINDINHA2_jpg.jpg?v=1793838809"
     },
     "15439354921128": {
@@ -782,7 +782,7 @@
       "url": "https://berzerk.com.br/products/oversized-ppg-bubbles",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/FLORZINHA2_jpg.jpg?v=1793838737"
     },
     "15439353249960": {
@@ -944,7 +944,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-phantom",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1788490970773-kxn22b.jpg?v=1788490971"
     },
     "9567743213736": {
@@ -953,7 +953,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9567101157544": {
@@ -980,7 +980,7 @@
       "url": "https://berzerk.com.br/products/oversized-baki",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image_5.jpg?v=1788526735"
     },
     "9070750564520": {
@@ -998,7 +998,7 @@
       "url": "https://berzerk.com.br/products/oversized-jpnwar",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783427120419-cxg8it.jpg?v=1783427148"
     },
     "9457265737896": {
@@ -1016,7 +1016,7 @@
       "url": "https://berzerk.com.br/products/oversized-unstoppable",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/unsto.jpg?v=1790793468"
     },
     "9524570423464": {
@@ -1051,8 +1051,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-kitsune",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Kitsunecostas.jpg?v=1786467574"
     },
     "9208558878888": {
@@ -1069,8 +1069,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-aesthetic",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783422826353-49vmnc.png?v=1783422853"
     },
     "9546431398056": {
@@ -1160,7 +1160,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-off-fruits",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Off-whiteFrutas_e84e18b1-d0fd-4558-b6ab-dc7272227c6e.jpg?v=1787143510"
     },
     "9572523245736": {
@@ -1196,7 +1196,7 @@
       "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-yamato",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/costas_geisha.jpg?v=1788527269"
     },
     "9533042000040": {
@@ -1249,8 +1249,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-eternity-v2",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Eternalcosta.png?v=1785418959"
     },
     "9495165993128": {
@@ -1286,7 +1286,7 @@
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-azul-symbol",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-azul.png?v=1789757756"
     },
     "9496692654248": {
