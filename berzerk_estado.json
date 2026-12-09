@@ -251,7 +251,7 @@
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-branco",
       "preco": "89.90",
       "disponivel": true,
-      "tamanhos": "M, GG",
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/dc493f34-93c3-43ee-8985-17a2a5708803.png?v=1795784601"
     },
     "9592812109992": {
@@ -368,7 +368,7 @@
       "url": "https://berzerk.com.br/products/moletom-oversized-japonese-culture",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MOLETOMKANJIC.png?v=1795090134"
     },
     "15396101488808": {
@@ -1441,15 +1441,6 @@
       "disponivel": true,
       "tamanhos": "P, M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Explodefrutas.jpg?v=1787143251"
-    },
-    "9543986184360": {
-      "titulo": "Oversized - Byakko",
-      "categoria": "Oversized",
-      "url": "https://berzerk.com.br/products/oversized-byakko",
-      "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
-      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/byakkocostas.jpg?v=1787141750"
     },
     "8826165526696": {
       "titulo": "Oversized - Zeus",
