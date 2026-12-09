@@ -412,8 +412,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/camiseta-oversized-masculina-preta-berzerk-ashura",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta_Oversized_masculina_preta_berzerk_-_Ashura.jpg?v=1790952336"
     },
     "15457108099240": {
@@ -448,8 +448,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-symbol-terra",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/587842b3-52be-410b-98be-afc5df901037.png?v=1794919042"
     },
     "15439438282920": {
@@ -538,8 +538,8 @@
       "categoria": "oversized",
       "url": "https://berzerk.com.br/products/oversized-rick-and-morty-rick",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Camiseta_oversized_preta_Rick_and_Morty_frente_com_logo_e_costas_com_o_rosto_do_Rick_e_o_nome_em_letreiro_metal.png?v=1795637272"
     },
     "9477004165288": {
@@ -998,7 +998,7 @@
       "url": "https://berzerk.com.br/products/oversized-jpnwar",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783427120419-cxg8it.jpg?v=1783427148"
     },
     "9457265737896": {
@@ -1106,7 +1106,7 @@
       "url": "https://berzerk.com.br/products/oversized-archangel",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ANJOC.png?v=1794424271"
     },
     "9437310386344": {
@@ -1115,7 +1115,7 @@
       "url": "https://berzerk.com.br/products/oversized-ronim",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Ronin_Costas.png?v=1779202633"
     },
     "9282792554664": {
@@ -1142,7 +1142,7 @@
       "url": "https://berzerk.com.br/products/oversized-shinimagi",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/SKULL_C_V2.png?v=1788991603"
     },
     "9524620918952": {
@@ -1376,7 +1376,7 @@
       "url": "https://berzerk.com.br/products/camiseta-oversized-preta-berzerk-leg-day",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "G, GG, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Camiseta_oversized_preta_Berzerk_Leg_Day_com_estampa_de_anjinho_e_lettering_g_tico_nas_costas.jpg?v=1791556181"
     },
     "9294345961640": {
