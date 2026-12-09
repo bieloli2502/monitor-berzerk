@@ -980,7 +980,7 @@
       "url": "https://berzerk.com.br/products/oversized-baki",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image_5.jpg?v=1788526735"
     },
     "9070750564520": {
@@ -1069,8 +1069,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-aesthetic",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783422826353-49vmnc.png?v=1783422853"
     },
     "9546431398056": {
@@ -1097,7 +1097,7 @@
       "url": "https://berzerk.com.br/products/oversized-geisha",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, XG, G3",
+      "tamanhos": "P, M, G, GG, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1778600391731-jxmjf3.jpg?v=1778600405"
     },
     "9322348839080": {
@@ -1124,7 +1124,7 @@
       "url": "https://berzerk.com.br/products/oversized-raze-copia",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-MASCULINA-RESSURECTED-BERZERK-COSTAS.jpg?v=1791845486"
     },
     "9533025058984": {
