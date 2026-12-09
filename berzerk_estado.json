@@ -395,7 +395,7 @@
       "url": "https://berzerk.com.br/products/oversized-kensei",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kensei1_jpg.jpg?v=1793511942"
     },
     "8570483376296": {
@@ -404,7 +404,7 @@
       "url": "https://berzerk.com.br/products/casemiseta-oversized-berzerk-preta-myth",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-PRETA-BERZERK-MYTH.jpg?v=1789001047"
     },
     "9615437398184": {
@@ -791,7 +791,7 @@
       "url": "https://berzerk.com.br/products/oversized-ppg-buttercup",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Docinhooffmockuop.png?v=1793838827"
     },
     "15471964094632": {
@@ -1366,8 +1366,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-preto-symbol",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-preto.png?v=1789757962"
     },
     "8474240811176": {
