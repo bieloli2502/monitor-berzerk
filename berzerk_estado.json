@@ -259,8 +259,8 @@
       "categoria": "Moletom",
       "url": "https://berzerk.com.br/products/blusa-oversized-moletom-preto",
       "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Moletom.jpg?v=1790340762"
     },
     "9590638411944": {
@@ -404,7 +404,7 @@
       "url": "https://berzerk.com.br/products/oversized-ssj3",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, XG",
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790013995596-myx8ch.webp?v=1790014013"
     },
     "9635834855592": {
@@ -935,7 +935,7 @@
       "url": "https://berzerk.com.br/products/camiseta-oversized-masculina-preta-berzerk-ashura",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, G, XG",
+      "tamanhos": "G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta_Oversized_masculina_preta_berzerk_-_Ashura.jpg?v=1790952336"
     },
     "15457108099240": {
