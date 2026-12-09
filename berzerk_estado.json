@@ -350,7 +350,7 @@
       "url": "https://berzerk.com.br/products/oversized-vintage",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fix_gola_jpg.jpg?v=1793556610"
     },
     "15425732640936": {
@@ -1051,8 +1051,8 @@
       "categoria": "oversized",
       "url": "https://berzerk.com.br/products/oversized-rick-and-morty-portal",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/2bce3c37-66da-46d5-b3c5-450fa5b5d9cf.png?v=1795637106"
     },
     "15519535562920": {
