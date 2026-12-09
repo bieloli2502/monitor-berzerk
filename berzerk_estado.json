@@ -27,6 +27,42 @@
       "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux7FRENTE.png?v=1788461061"
     },
+    "9483145707688": {
+      "titulo": "Oversized - Rux - Chasing Progress",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-strong",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG, G3",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtazul_JunkyardStrong2026.png?v=1790949551"
+    },
+    "9540117266600": {
+      "titulo": "Oversized - Rux - Warrior",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-warrior",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG, G3",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
+    },
+    "9483151507624": {
+      "titulo": "Oversized - Rux - Postmark",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-junkyard",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, GG, XG, G3",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD27FRENTE.png?v=1786671546"
+    },
+    "9524570095784": {
+      "titulo": "Oversized - Rux - Rino Mask",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-rino-mask",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux6FRENTE.png?v=1788461131"
+    },
     "9524570423464": {
       "titulo": "Oversized - Rux - Samurai Squat",
       "categoria": "RUX",
@@ -44,6 +80,15 @@
       "disponivel": false,
       "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux3FRENTE.png?v=1788460949"
+    },
+    "9483144495272": {
+      "titulo": "Oversized - Rux- Dragon Fluor",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-fluordragon",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, G, GG, XG, G5",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD22FRENTE.png?v=1786671652"
     },
     "9483145347240": {
       "titulo": "Oversized - Rux - Rhino Grifo",
@@ -98,6 +143,15 @@
       "disponivel": true,
       "tamanhos": "P, M, G, GG, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux9FRENTE.png?v=1788460870"
+    },
+    "9540119593128": {
+      "titulo": "Regata - Rux - Koi",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/regata-rux-koi",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
     },
     "9473398735016": {
       "titulo": "Oversized - Rux - Shadow",
@@ -182,6 +236,186 @@
     }
   },
   "geral": {
+    "9545289171112": {
+      "titulo": "Oversized -  Cursed",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-cursed",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ESTIGMAC.png?v=1795107992"
+    },
+    "9543993458856": {
+      "titulo": "Oversized - Fujin",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-fujin",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fuijin.png?v=1788480912"
+    },
+    "9543990280360": {
+      "titulo": "Oversized - Couple",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-couple",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Couple_2b6c5d0c-48dc-4840-b299-fd4543a61da0.jpg?v=1787141966"
+    },
+    "9540119593128": {
+      "titulo": "Regata - Rux - Koi",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/regata-rux-koi",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
+    },
+    "9540117266600": {
+      "titulo": "Oversized - Rux - Warrior",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-warrior",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG, G3",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
+    },
+    "9540025221288": {
+      "titulo": "Oversized - Symbol - Infinity",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-symbol-infinity",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/symbol_azul_placid_jpg.jpg?v=1793497448"
+    },
+    "9532937109672": {
+      "titulo": "Oversized - Gueixa",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-gueixa",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/GueixaJP.jpg?v=1787140126"
+    },
+    "9532914630824": {
+      "titulo": "Oversized - Stronger",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-stronger",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RELENTLESSC.png?v=1794918810"
+    },
+    "9524615807144": {
+      "titulo": "Oversized - Fight Club",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-fight-club",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fightclubcostas.jpg?v=1787079692"
+    },
+    "9524570095784": {
+      "titulo": "Oversized - Rux - Rino Mask",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-rino-mask",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux6FRENTE.png?v=1788461131"
+    },
+    "9495373152424": {
+      "titulo": "Oversized - TokyoDestroy",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-tokyodestroy",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "M, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/TOKYODESTROY1.jpg?v=1783512984"
+    },
+    "9483283792040": {
+      "titulo": "Freaky Season - Legends",
+      "categoria": "freaky legacy",
+      "url": "https://berzerk.com.br/products/oversized-black-season",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/legends1.jpg?v=1782840314"
+    },
+    "9483151507624": {
+      "titulo": "Oversized - Rux - Postmark",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-junkyard",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, GG, XG, G3",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD27FRENTE.png?v=1786671546"
+    },
+    "9483145707688": {
+      "titulo": "Oversized - Rux - Chasing Progress",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-strong",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG, G3",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtazul_JunkyardStrong2026.png?v=1790949551"
+    },
+    "9483144495272": {
+      "titulo": "Oversized - Rux- Dragon Fluor",
+      "categoria": "RUX",
+      "url": "https://berzerk.com.br/products/oversized-rux-fluordragon",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, G, GG, XG, G5",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD22FRENTE.png?v=1786671652"
+    },
+    "9472634880168": {
+      "titulo": "Oversized - My melody",
+      "categoria": "Oversized - Kitty",
+      "url": "https://berzerk.com.br/products/oversized-my-melody",
+      "preco": "99.90",
+      "disponivel": true,
+      "tamanhos": "P, M, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/costas_berzerk.png?v=1786364084"
+    },
+    "9466544619688": {
+      "titulo": "Oversized PPG - Macaco Louco",
+      "categoria": "PPG - MACACO LOUCO",
+      "url": "https://berzerk.com.br/products/oversized-mojo-jojo",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "M, G",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/moojo.jpg?v=1783349190"
+    },
+    "9282922414248": {
+      "titulo": "Poliamida Tech Running - Marinho - Symbol",
+      "categoria": "Poliamida Tech",
+      "url": "https://berzerk.com.br/products/poliamida-tech-running-marinho-symbol",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "G",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/drytech_marinho.jpg?v=1769040941"
+    },
+    "9140623540392": {
+      "titulo": "Oversized - Shura",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-shura",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shura1.jpg?v=1770049509"
+    },
+    "8840804040872": {
+      "titulo": "Oversized - Carboctopus",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-carboctopus-preta",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Camiseta_Oversized_Berzerk_-_Carboctopus_-_Preta.jpg?v=1789001433"
+    },
     "15470959362216": {
       "titulo": "Short Dry Fit 2 em 1 - Compressão - Azul França - Symbol",
       "categoria": "Geral",
