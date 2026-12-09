@@ -216,6 +216,15 @@
       "tamanhos": "M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
+    "9567090016424": {
+      "titulo": "Calça RUX - Military",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/calca-rux-military",
+      "preco": "119.90",
+      "disponivel": true,
+      "tamanhos": "M, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786665458229-p1lyv6.jpg?v=1786665432"
+    },
     "9603191472296": {
       "titulo": "Calça RUX - Phantom",
       "categoria": "Geral",
@@ -236,6 +245,285 @@
     }
   },
   "geral": {
+    "15616494272680": {
+      "titulo": "Calça Oversized - Moletom Branco",
+      "categoria": "MOLETOM",
+      "url": "https://berzerk.com.br/products/calca-oversized-moletom-branco",
+      "preco": "89.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/dc493f34-93c3-43ee-8985-17a2a5708803.png?v=1795784601"
+    },
+    "9592812109992": {
+      "titulo": "Moletom Oversized - Preto",
+      "categoria": "Moletom",
+      "url": "https://berzerk.com.br/products/blusa-oversized-moletom-preto",
+      "preco": "99.90",
+      "disponivel": true,
+      "tamanhos": "P, G, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Moletom.jpg?v=1790340762"
+    },
+    "9590638411944": {
+      "titulo": "Moletom Oversized - Off White",
+      "categoria": "Moletom",
+      "url": "https://berzerk.com.br/products/blusa-oversized-moletom-off-white",
+      "preco": "99.90",
+      "disponivel": true,
+      "tamanhos": "M, G, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/moletomoff_e02b7381-9e66-4f43-9595-a64aebc7d6ca.jpg?v=1788528754"
+    },
+    "15519724929192": {
+      "titulo": "Oversized - R&M - Morty",
+      "categoria": "oversized",
+      "url": "https://berzerk.com.br/products/oversized-rick-and-morty-morty",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Mortynew.png?v=1795704323"
+    },
+    "15519459836072": {
+      "titulo": "Oversized - R&M - Multiverse",
+      "categoria": "oversized",
+      "url": "https://berzerk.com.br/products/oversized-rick-and-morty-multiverse",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Camiseta_oversized_preta_Rick_and_Morty_Multiverse_frente_com_letreiro_verde_e_costas_com_a_nave_do_Rick_e_o_multiverso.png?v=1795637024"
+    },
+    "15519418187944": {
+      "titulo": "camiseta Egípcio Premium - Militar",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-militar",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/EGIVERDE1.png?v=1794594376"
+    },
+    "15471969992872": {
+      "titulo": "Camiseta Egípcio Premium - Verde",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-verde",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/verde.png?v=1793643418"
+    },
+    "15471968223400": {
+      "titulo": "Camiseta Egípcio Premium - Bege",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-bege",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.58_1.jpg?v=1793640336"
+    },
+    "15471966060712": {
+      "titulo": "Camiseta Egípcio Premium - Branco",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-branco",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.56.jpg?v=1793640178"
+    },
+    "15471963603112": {
+      "titulo": "Camiseta Egípcio Premium - Marinho",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-marinho",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.58.jpg?v=1793640245"
+    },
+    "15470958805160": {
+      "titulo": "Short Dry Fit 2 em 1 - Compressão - Preto - Logo",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/short-dry-fit-2-em-1-compressao-preto-logo-1",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/8e40754a-bad6-479f-bdf3-0361ec64defd_21c25e6f-341a-44ff-b604-5ec208cd8023.jpg?v=1793491051"
+    },
+    "15466783899816": {
+      "titulo": "Oversized - Vintage",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-vintage",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fix_gola_jpg.jpg?v=1793556610"
+    },
+    "15425732640936": {
+      "titulo": "Oversized - Against The ODDS",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-against-the-odds",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/odds_jpg_a06b68b5-0d7e-403d-ac9c-9e377ff74ed5.jpg?v=1793502956"
+    },
+    "15396108042408": {
+      "titulo": "Moletom Oversized - Japonese Culture",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/moletom-oversized-japonese-culture",
+      "preco": "99.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MOLETOMKANJIC.png?v=1795090134"
+    },
+    "15396101488808": {
+      "titulo": "Moletom Oversized - Hayna",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/moletom-oversized-hayna",
+      "preco": "99.90",
+      "disponivel": true,
+      "tamanhos": "P, M, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MOLETOMC.png?v=1795539434"
+    },
+    "10309285740712": {
+      "titulo": "Oversized - Leg Day - Off White",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-leg-day-off-white",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/legdayof1_jpg.jpg?v=1792167088"
+    },
+    "10306521333928": {
+      "titulo": "Oversized - Signature",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-signature",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BZKBLUEFV2.png?v=1792434012"
+    },
+    "9635836166312": {
+      "titulo": "Oversized - SSJ3",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-ssj3",
+      "preco": "74.90",
+      "disponivel": true,
+      "tamanhos": "P, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790013995596-myx8ch.webp?v=1790014013"
+    },
+    "9635834855592": {
+      "titulo": "Oversized - Shenlong Black",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-shenlong-black",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790013863216-6whqu6.webp?v=1790013886"
+    },
+    "9635833413800": {
+      "titulo": "Oversized - BOO",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-boo",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "P, M, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/boocosta.webp?v=1790013910"
+    },
+    "9635793502376": {
+      "titulo": "Oversized - Symbol Off white",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-symbol-off-white",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OFFSYMBOLF.png?v=1792669771"
+    },
+    "9635786916008": {
+      "titulo": "Oversized - Raijan",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-raijan",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-10-05at13.47.51.jpg?v=1791219172"
+    },
+    "9625375375528": {
+      "titulo": "Oversized - Lettering - Off white",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-lettering-off-white",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-BERZERK-OFFWHITE-NOVA_-_FRENTE_V2.png?v=1791554588"
+    },
+    "9625370951848": {
+      "titulo": "Oversized - Bulking Donut",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/camiseta-oversized-masculina-berzerk-preta-bulking-donut",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-oversized-masculina-preta-berzerk-Oversized_-_Bulking_Donut.png?v=1790952212"
+    },
+    "9625369772200": {
+      "titulo": "Oversized - Pizza",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/oversized-pizzanova",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtpretoBULKINGSEASON.png?v=1791394509"
+    },
+    "9615436644520": {
+      "titulo": "Oversized - Cheat Death",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-cheat-death",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "M, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1789135123587-maot3q_1.jpg?v=1790792693"
+    },
+    "9611240833192": {
+      "titulo": "Poliamida Pro - Branca - Symbol",
+      "categoria": "Poliamida Tech",
+      "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-branca-symbol",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BFRENTE1.png?v=1790684664"
+    },
+    "9580734218408": {
+      "titulo": "Poliamida Tech Running - preta - Lettering",
+      "categoria": "Poliamida Tech",
+      "url": "https://berzerk.com.br/products/poliamida-tech-running-preta-lettering",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lettering_2518a541-66f9-4107-aa98-52ba0a9af6d8.png?v=1788198747"
+    },
+    "9572594942120": {
+      "titulo": "Jersey Oversized Branca - CF - Hana",
+      "categoria": "jersey",
+      "url": "https://berzerk.com.br/products/jersey-branca-cf-hana",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/japao3.jpg?v=1788526453"
+    },
+    "9571793371304": {
+      "titulo": "Oversized - Kurabu",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-kurabu",
+      "preco": "57.90",
+      "disponivel": true,
+      "tamanhos": "P, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1784731773163-a4rl38_244dac95-17ae-4e5a-ad8a-856d7c67e5b8.jpg?v=1786967534"
+    },
+    "9567090016424": {
+      "titulo": "Calça RUX - Military",
+      "categoria": "Geral",
+      "url": "https://berzerk.com.br/products/calca-rux-military",
+      "preco": "119.90",
+      "disponivel": true,
+      "tamanhos": "M, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786665458229-p1lyv6.jpg?v=1786665432"
+    },
     "9545289171112": {
       "titulo": "Oversized -  Cursed",
       "categoria": "Oversized",
