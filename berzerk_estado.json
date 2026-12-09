@@ -150,7 +150,7 @@
       "url": "https://berzerk.com.br/products/regata-rux-koi",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
     },
     "9473398735016": {
@@ -575,7 +575,7 @@
       "url": "https://berzerk.com.br/products/regata-rux-koi",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
     },
     "9540117266600": {
@@ -592,8 +592,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-symbol-infinity",
       "preco": "49.90",
-      "disponivel": true,
-      "tamanhos": "GG",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/symbol_azul_placid_jpg.jpg?v=1793497448"
     },
     "9532937109672": {
@@ -1583,7 +1583,7 @@
       "url": "https://berzerk.com.br/products/oversized-kitsune",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
+      "tamanhos": "M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Kitsunecostas.jpg?v=1786467574"
     },
     "9208558878888": {
