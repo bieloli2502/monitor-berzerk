@@ -1447,8 +1447,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-byakko",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/byakkocostas.jpg?v=1787141750"
     },
     "8826165526696": {
