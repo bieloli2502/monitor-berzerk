@@ -665,7 +665,7 @@
       "url": "https://berzerk.com.br/products/jersey-kuromi",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "PP",
+      "tamanhos": "PP, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kuromi1.jpg?v=1788525735"
     },
     "9572590780584": {
@@ -1097,7 +1097,7 @@
       "url": "https://berzerk.com.br/products/oversized-geisha",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, XG",
+      "tamanhos": "P, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1778600391731-jxmjf3.jpg?v=1778600405"
     },
     "9322348839080": {
@@ -1160,7 +1160,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-off-fruits",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Off-whiteFrutas_e84e18b1-d0fd-4558-b6ab-dc7272227c6e.jpg?v=1787143510"
     },
     "9572523245736": {
