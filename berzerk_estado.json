@@ -835,8 +835,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-akaza",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/akaza_correcao.jpg?v=1789495356"
     },
     "9524577730728": {
@@ -926,7 +926,7 @@
       "url": "https://berzerk.com.br/products/moletom-oversized-fight-club",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, XG",
+      "tamanhos": "P, M, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MOLETOMTIGERC.png?v=1795089906"
     },
     "9635586965672": {
