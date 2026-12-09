@@ -350,7 +350,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-marinho",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.58.jpg?v=1793640245"
     },
     "15470958805160": {
@@ -421,8 +421,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-ssj3",
       "preco": "74.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790013995596-myx8ch.webp?v=1790014013"
     },
     "9635834855592": {
@@ -763,8 +763,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-vegetta",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OFFVEGETAC.png?v=1792669919"
     },
     "9635588898984": {
