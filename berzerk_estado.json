@@ -448,8 +448,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-symbol-terra",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/587842b3-52be-410b-98be-afc5df901037.png?v=1794919042"
     },
     "15439438282920": {
@@ -485,7 +485,7 @@
       "url": "https://berzerk.com.br/products/oversized-hello-kitty-rubro",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/HelloKitty-CamisaVermelhafRENTE.png?v=1778174392"
     },
     "15490889613480": {
@@ -710,7 +710,7 @@
       "url": "https://berzerk.com.br/products/oversized-hk-goth-kitty",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/hk_novovoovovo.png?v=1794418619"
     },
     "15442072109224": {
@@ -718,8 +718,8 @@
       "categoria": "Oversized - Kitty 03",
       "url": "https://berzerk.com.br/products/oversized-hk-little-kuromi",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kjurodsn.png?v=1794877476"
     },
     "15439533310120": {
@@ -845,7 +845,7 @@
       "url": "https://berzerk.com.br/products/oversized-exclusivo-preto",
       "preco": "52.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/arte_redimensionada_1576x2048_1.png?v=1793557991"
     },
     "15426070544552": {
@@ -925,8 +925,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-byakko",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/byakkocostas.jpg?v=1787141750"
     },
     "8826165526696": {
@@ -1043,7 +1043,7 @@
       "url": "https://berzerk.com.br/products/oversized-ambigrama",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783427217982-rv6hy1.jpg?v=1783427264"
     },
     "9532943106216": {
@@ -1070,7 +1070,7 @@
       "url": "https://berzerk.com.br/products/oversized-aesthetic",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783422826353-49vmnc.png?v=1783422853"
     },
     "9546431398056": {
@@ -1295,7 +1295,7 @@
       "url": "https://berzerk.com.br/products/oversized-jiujitsu",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/JIUC.png?v=1788980177"
     },
     "9466543177896": {
