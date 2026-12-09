@@ -141,7 +141,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-japan",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux2FRENTE.png?v=1788460978"
     },
     "9540101144744": {
@@ -431,7 +431,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-japan",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux2FRENTE.png?v=1788460978"
     },
     "9473398735016": {
@@ -485,7 +485,7 @@
       "url": "https://berzerk.com.br/products/oversized-hello-kitty-rubro",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/HelloKitty-CamisaVermelhafRENTE.png?v=1778174392"
     },
     "15490889613480": {
@@ -566,7 +566,7 @@
       "url": "https://berzerk.com.br/products/oversized-lettering-creme",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/150e4179-6473-44ad-b8ab-de4b3112389e.png?v=1794424729"
     },
     "15428354605224": {
@@ -746,7 +746,7 @@
       "url": "https://berzerk.com.br/products/oversized-hello-kitty-black",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG",
+      "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1781552334248-ctb0uo.png?v=1781552344"
     },
     "15408235151528": {
@@ -934,8 +934,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-zeus",
       "preco": "54.90",
-      "disponivel": true,
-      "tamanhos": "M, G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/zeus1_jpg.jpg?v=1793503000"
     },
     "9603191472296": {
@@ -1034,7 +1034,7 @@
       "url": "https://berzerk.com.br/products/oversized-valkyrie",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-Oversized-Valkyrie-preta.png?v=1787949668"
     },
     "9495058809000": {
@@ -1097,7 +1097,7 @@
       "url": "https://berzerk.com.br/products/oversized-geisha",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "P, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1778600391731-jxmjf3.jpg?v=1778600405"
     },
     "9322348839080": {
@@ -1142,7 +1142,7 @@
       "url": "https://berzerk.com.br/products/oversized-shinimagi",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/SKULL_C_V2.png?v=1788991603"
     },
     "9524620918952": {
@@ -1277,7 +1277,7 @@
       "url": "https://berzerk.com.br/products/oversized-kagehime",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1783435246128-3sizk3.jpg?v=1783435313"
     },
     "9438450745512": {
@@ -1358,7 +1358,7 @@
       "url": "https://berzerk.com.br/products/poliamida-tech-running-rubro-symbol",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-vermelha.png?v=1789757523"
     },
     "9270014804136": {
