@@ -15,7 +15,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-shogun",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux8FRENTE.png?v=1788460907"
     },
     "9524572979368": {
@@ -96,7 +96,7 @@
       "url": "https://berzerk.com.br/products/oversized-samurai-squatinfinity",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "G3",
+      "tamanhos": "P, M, G, GG, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux9FRENTE.png?v=1788460870"
     },
     "9473398735016": {
@@ -158,8 +158,8 @@
       "categoria": "calça rux",
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "9603191472296": {
@@ -241,8 +241,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-excuses",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/excuses1.jpg?v=1788531384"
     },
     "9572448534696": {
@@ -250,8 +250,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-cf-akuma",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ComamfrutasMockup.jpg?v=1787142408"
     },
     "9545114419368": {
@@ -412,8 +412,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/camiseta-oversized-masculina-preta-berzerk-ashura",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "P, M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta_Oversized_masculina_preta_berzerk_-_Ashura.jpg?v=1790952336"
     },
     "15457108099240": {
@@ -467,7 +467,7 @@
       "url": "https://berzerk.com.br/products/oversized-ppg-townsville-trio",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG",
+      "tamanhos": "M, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/PPGTRIO1_jpg.jpg?v=1793838761"
     },
     "9554102681768": {
@@ -520,8 +520,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-marinho",
       "preco": "89.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CALCAAZUL_3e54a495-ed75-4437-abc5-5456f0d87288.png?v=1795784547"
     },
     "15519700123816": {
@@ -547,8 +547,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-symbom-marrom",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MARROMSYMBOL.png?v=1795538594"
     },
     "9524582645928": {
@@ -557,7 +557,7 @@
       "url": "https://berzerk.com.br/products/oversized-samurai-squatinfinity",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "G3",
+      "tamanhos": "P, M, G, GG, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux9FRENTE.png?v=1788460870"
     },
     "15508959789224": {
@@ -674,7 +674,7 @@
       "url": "https://berzerk.com.br/products/jersey-cf-hana-preta",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, G, GG, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/jersey-comam-frutas-hana-preta.jpg?v=1788275732"
     },
     "9567100174504": {
@@ -682,8 +682,8 @@
       "categoria": "calça rux",
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "9321244098728": {
@@ -755,7 +755,7 @@
       "url": "https://berzerk.com.br/products/overiszed-shadow-fang",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/FANGSHADOW_jpg.jpg?v=1793898688"
     },
     "15439534784680": {
@@ -800,7 +800,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-off-white",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, GG",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57.jpg?v=1793640226"
     },
     "15471962620072": {
@@ -862,8 +862,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-1979",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/old1.jpg_2.jpg?v=1793494366"
     },
     "15426048622760": {
@@ -908,7 +908,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-5-am",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/vfinal.jpg?v=1787144027"
     },
     "9572460331176": {
@@ -917,7 +917,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-explode-frutas",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "P, M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Explodefrutas.jpg?v=1787143251"
     },
     "9543986184360": {
@@ -1006,8 +1006,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-strenght-bear",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1780338904627-zteqd5.jpg?v=1780338913"
     },
     "9615435104424": {
@@ -1078,8 +1078,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-dragao-azul",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/DragaoAzul.jpg?v=1787142149"
     },
     "9554137710760": {
@@ -1087,8 +1087,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-eagle-spirit",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Eagle.jpg?v=1787142266"
     },
     "9437322444968": {
@@ -1151,7 +1151,7 @@
       "url": "https://berzerk.com.br/products/oversized-alfa",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1784232064930-7os1bc.png?v=1784232146"
     },
     "9572527669416": {
@@ -1169,7 +1169,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-quem-fez-dieta-e-atleta",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Quemfezdietaeatleta.jpg?v=1787143884"
     },
     "9572463542440": {
@@ -1178,7 +1178,7 @@
       "url": "https://berzerk.com.br/products/oversized-chibi",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ComamFrutasChibicostas.jpg?v=1787143156"
     },
     "9572457480360": {
@@ -1205,7 +1205,7 @@
       "url": "https://berzerk.com.br/products/oversized-face",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-Oversized-Face-preto.webp?v=1793123358"
     },
     "9532890284200": {
@@ -1223,7 +1223,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-shogun",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux8FRENTE.png?v=1788460907"
     },
     "9524572979368": {
@@ -1304,7 +1304,7 @@
       "url": "https://berzerk.com.br/products/oversized-blossom",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "XG",
+      "tamanhos": "P, M, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/flor1.jpg?v=1783349039"
     },
     "9506534097064": {
@@ -1331,7 +1331,7 @@
       "url": "https://berzerk.com.br/products/oversized-butter-over",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "XG",
+      "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lindinha1.jpg?v=1783349084"
     },
     "9466544292008": {
@@ -1340,7 +1340,7 @@
       "url": "https://berzerk.com.br/products/oversized-bubble-mock-png",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "XG",
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/bub1_c7ced72a-a179-47f3-b6dc-a0891bf9aba3.jpg?v=1783349065"
     },
     "9308955312296": {
