@@ -575,7 +575,7 @@
       "url": "https://berzerk.com.br/products/oversized-symbol-infinity",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "M, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/symbol_azul_placid_jpg.jpg?v=1793497448"
     },
     "9532937109672": {
@@ -736,8 +736,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-new-arnold",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "GG",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtBerzerkroxoescurocomasas.png?v=1790957892"
     },
     "9635820830888": {
@@ -1295,7 +1295,7 @@
       "url": "https://berzerk.com.br/products/oversized-ppg-blossom",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/LINDINHA2_jpg.jpg?v=1793838809"
     },
     "15439354921128": {
@@ -1700,7 +1700,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-oakinase",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/cfoakinase.jpg?v=1787143174"
     },
     "9533049209000": {
