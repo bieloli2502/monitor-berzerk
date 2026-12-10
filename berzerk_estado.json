@@ -1313,7 +1313,7 @@
       "url": "https://berzerk.com.br/products/oversized-ppg-blossom",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, XG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/LINDINHA2_jpg.jpg?v=1793838809"
     },
     "15439354921128": {
@@ -1582,8 +1582,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-kitsune",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Kitsunecostas.jpg?v=1786467574"
     },
     "9208558878888": {
