@@ -403,8 +403,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-leg-day-off-white",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/legdayof1_jpg.jpg?v=1792167088"
     },
     "10306521333928": {
@@ -412,8 +412,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-signature",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BZKBLUEFV2.png?v=1792434012"
     },
     "9635836166312": {
@@ -512,7 +512,7 @@
       "url": "https://berzerk.com.br/products/poliamida-tech-running-preta-lettering",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "M, GG",
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lettering_2518a541-66f9-4107-aa98-52ba0a9af6d8.png?v=1788198747"
     },
     "9572594942120": {
@@ -710,7 +710,7 @@
       "url": "https://berzerk.com.br/products/oversized-shura",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shura1.jpg?v=1770049509"
     },
     "8840804040872": {
@@ -782,7 +782,7 @@
       "url": "https://berzerk.com.br/products/oversized-excuses",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/excuses1.jpg?v=1788531384"
     },
     "9572448534696": {
