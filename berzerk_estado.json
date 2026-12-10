@@ -141,7 +141,7 @@
       "url": "https://berzerk.com.br/products/oversized-samurai-squatinfinity",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, G3",
+      "tamanhos": "P, M, GG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux9FRENTE.png?v=1788460870"
     },
     "9540119593128": {
@@ -286,8 +286,8 @@
       "categoria": "Moletom",
       "url": "https://berzerk.com.br/products/blusa-oversized-moletom-off-white",
       "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/moletomoff_e02b7381-9e66-4f43-9595-a64aebc7d6ca.jpg?v=1788528754"
     },
     "15519724929192": {
@@ -1097,7 +1097,7 @@
       "url": "https://berzerk.com.br/products/oversized-samurai-squatinfinity",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, G3",
+      "tamanhos": "P, M, GG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux9FRENTE.png?v=1788460870"
     },
     "15508959789224": {
