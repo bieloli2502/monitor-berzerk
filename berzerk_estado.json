@@ -1231,8 +1231,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-bear",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/urso1.jpg?v=1772722444"
     },
     "9445509398696": {
@@ -1898,7 +1898,7 @@
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-preto-symbol",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "P, G, GG",
+      "tamanhos": "P, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-preto.png?v=1789757962"
     },
     "8474240811176": {
