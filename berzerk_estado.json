@@ -521,7 +521,7 @@
       "url": "https://berzerk.com.br/products/jersey-branca-cf-hana",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
+      "tamanhos": "G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/japao3.jpg?v=1788526453"
     },
     "9571793371304": {
@@ -1231,8 +1231,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-bear",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/urso1.jpg?v=1772722444"
     },
     "9445509398696": {
@@ -1862,7 +1862,7 @@
       "url": "https://berzerk.com.br/products/oversized-butter-over",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, GG, XG",
+      "tamanhos": "GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lindinha1.jpg?v=1783349084"
     },
     "9466544292008": {
@@ -1907,7 +1907,7 @@
       "url": "https://berzerk.com.br/products/camiseta-oversized-preta-berzerk-leg-day",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "P, G, GG",
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Camiseta_oversized_preta_Berzerk_Leg_Day_com_estampa_de_anjinho_e_lettering_g_tico_nas_costas.jpg?v=1791556181"
     },
     "9294345961640": {
