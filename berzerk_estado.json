@@ -458,7 +458,7 @@
       "url": "https://berzerk.com.br/products/oversized-raijan",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "G, GG",
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-10-05at13.47.51.jpg?v=1791219172"
     },
     "9625375375528": {
@@ -935,7 +935,7 @@
       "url": "https://berzerk.com.br/products/oversized-kensei",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kensei1_jpg.jpg?v=1793511942"
     },
     "8570483376296": {
@@ -1205,7 +1205,7 @@
       "url": "https://berzerk.com.br/products/jersey-kuromi",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "PP, P",
+      "tamanhos": "PP, P, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kuromi1.jpg?v=1788525735"
     },
     "9572590780584": {
@@ -1582,8 +1582,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-kitsune",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Kitsunecostas.jpg?v=1786467574"
     },
     "9208558878888": {
