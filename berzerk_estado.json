@@ -295,8 +295,8 @@
       "categoria": "oversized",
       "url": "https://berzerk.com.br/products/oversized-rick-and-morty-morty",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Mortynew.png?v=1795704323"
     },
     "15519459836072": {
@@ -403,8 +403,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-leg-day-off-white",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/legdayof1_jpg.jpg?v=1792167088"
     },
     "10306521333928": {
@@ -485,7 +485,7 @@
       "url": "https://berzerk.com.br/products/oversized-pizzanova",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "M, GG",
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtpretoBULKINGSEASON.png?v=1791394509"
     },
     "9615436644520": {
@@ -512,7 +512,7 @@
       "url": "https://berzerk.com.br/products/poliamida-tech-running-preta-lettering",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "GG",
+      "tamanhos": "M, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lettering_2518a541-66f9-4107-aa98-52ba0a9af6d8.png?v=1788198747"
     },
     "9572594942120": {
