@@ -620,7 +620,7 @@
       "url": "https://berzerk.com.br/products/oversized-fight-club",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, GG",
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fightclubcostas.jpg?v=1787079692"
     },
     "9524570095784": {
@@ -691,8 +691,8 @@
       "categoria": "PPG - MACACO LOUCO",
       "url": "https://berzerk.com.br/products/oversized-mojo-jojo",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/moojo.jpg?v=1783349190"
     },
     "9282922414248": {
