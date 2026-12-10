@@ -286,8 +286,8 @@
       "categoria": "Moletom",
       "url": "https://berzerk.com.br/products/blusa-oversized-moletom-off-white",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/moletomoff_e02b7381-9e66-4f43-9595-a64aebc7d6ca.jpg?v=1788528754"
     },
     "15519724929192": {
@@ -521,7 +521,7 @@
       "url": "https://berzerk.com.br/products/jersey-branca-cf-hana",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "G, GG, XG",
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/japao3.jpg?v=1788526453"
     },
     "9571793371304": {
@@ -1060,8 +1060,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-marinho",
       "preco": "89.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CALCAAZUL_3e54a495-ed75-4437-abc5-5456f0d87288.png?v=1795784547"
     },
     "15519700123816": {
@@ -1205,7 +1205,7 @@
       "url": "https://berzerk.com.br/products/jersey-kuromi",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "PP",
+      "tamanhos": "PP, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kuromi1.jpg?v=1788525735"
     },
     "9572590780584": {
