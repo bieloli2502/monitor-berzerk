@@ -86,8 +86,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-fluordragon",
       "preco": "74.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD22FRENTE.png?v=1786671652"
     },
     "9483145347240": {
@@ -521,7 +521,7 @@
       "url": "https://berzerk.com.br/products/jersey-branca-cf-hana",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "G, GG, XG",
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/japao3.jpg?v=1788526453"
     },
     "9571793371304": {
@@ -673,8 +673,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-fluordragon",
       "preco": "74.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD22FRENTE.png?v=1786671652"
     },
     "9472634880168": {
@@ -1241,7 +1241,7 @@
       "url": "https://berzerk.com.br/products/oversized-supresa",
       "preco": "39.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1779131826414-hy66id.png?v=1779131835"
     },
     "15442076500136": {
@@ -1349,7 +1349,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-preto",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57_1_c8498588-34b0-429a-8e5f-0680143ab17f.jpg?v=1793640189"
     },
     "9625374163112": {
@@ -1898,7 +1898,7 @@
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-preto-symbol",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "P, GG",
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-preto.png?v=1789757962"
     },
     "8474240811176": {
