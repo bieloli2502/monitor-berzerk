@@ -314,7 +314,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-militar",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/EGIVERDE1.png?v=1794594376"
     },
     "15471969992872": {
@@ -493,8 +493,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-cheat-death",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1789135123587-maot3q_1.jpg?v=1790792693"
     },
     "9611240833192": {
