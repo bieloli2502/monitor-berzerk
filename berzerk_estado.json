@@ -51,7 +51,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-junkyard",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, XG, G3",
+      "tamanhos": "XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD27FRENTE.png?v=1786671546"
     },
     "9524570095784": {
@@ -132,7 +132,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, XG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9524582645928": {
@@ -431,7 +431,7 @@
       "url": "https://berzerk.com.br/products/oversized-shenlong-black",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790013863216-6whqu6.webp?v=1790013886"
     },
     "9635833413800": {
@@ -656,7 +656,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-junkyard",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, XG, G3",
+      "tamanhos": "XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD27FRENTE.png?v=1786671546"
     },
     "9483145707688": {
@@ -925,8 +925,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/moletom-oversized-fight-club",
       "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MOLETOMTIGERC.png?v=1795089906"
     },
     "9635586965672": {
@@ -1448,7 +1448,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-5-am",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/vfinal.jpg?v=1787144027"
     },
     "9572460331176": {
@@ -1484,7 +1484,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, XG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9567101157544": {
