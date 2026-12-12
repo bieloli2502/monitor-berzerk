@@ -212,8 +212,8 @@
       "categoria": "calça rux",
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "9567090016424": {
@@ -1222,8 +1222,8 @@
       "categoria": "calça rux",
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "9321244098728": {
@@ -1250,7 +1250,7 @@
       "url": "https://berzerk.com.br/products/oversized-hk-goth-kitty",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/hk_novovoovovo.png?v=1794418619"
     },
     "15442072109224": {
@@ -1259,7 +1259,7 @@
       "url": "https://berzerk.com.br/products/oversized-hk-little-kuromi",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kjurodsn.png?v=1794877476"
     },
     "15439533310120": {
@@ -1709,7 +1709,7 @@
       "url": "https://berzerk.com.br/products/oversized-chibi",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ComamFrutasChibicostas.jpg?v=1787143156"
     },
     "9572457480360": {
