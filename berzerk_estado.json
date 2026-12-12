@@ -15,7 +15,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-shogun",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux8FRENTE.png?v=1788460907"
     },
     "9524572979368": {
@@ -251,7 +251,7 @@
       "url": "https://berzerk.com.br/products/blusa-moletom-zeus",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, XG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/7c70e9fa-16a3-428d-bdaa-a77ad51c913a.jpg?v=1796139914"
     },
     "15549366370472": {
@@ -313,8 +313,8 @@
       "categoria": "Camiseta Egípcio Premium",
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-militar",
       "preco": "79.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/EGIVERDE1.png?v=1794594376"
     },
     "15471969992872": {
@@ -1241,7 +1241,7 @@
       "url": "https://berzerk.com.br/products/oversized-supresa",
       "preco": "39.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
+      "tamanhos": "M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1779131826414-hy66id.png?v=1779131835"
     },
     "15442076500136": {
@@ -1322,7 +1322,7 @@
       "url": "https://berzerk.com.br/products/oversized-ppg-bubbles",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "M, XG",
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/FLORZINHA2_jpg.jpg?v=1793838737"
     },
     "15439353249960": {
@@ -1754,7 +1754,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-shogun",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux8FRENTE.png?v=1788460907"
     },
     "9524572979368": {
