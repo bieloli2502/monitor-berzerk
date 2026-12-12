@@ -42,7 +42,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, XG, G3",
+      "tamanhos": "P, M, GG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9483151507624": {
@@ -521,7 +521,7 @@
       "url": "https://berzerk.com.br/products/jersey-branca-cf-hana",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "G, GG",
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/japao3.jpg?v=1788526453"
     },
     "9571793371304": {
@@ -584,7 +584,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, XG, G3",
+      "tamanhos": "P, M, GG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9540025221288": {
@@ -1151,7 +1151,7 @@
       "url": "https://berzerk.com.br/products/oversized-lettering-marrom",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MARROMF.png?v=1794424151"
     },
     "9432972427432": {
@@ -1259,7 +1259,7 @@
       "url": "https://berzerk.com.br/products/oversized-hk-little-kuromi",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kjurodsn.png?v=1794877476"
     },
     "15439533310120": {
@@ -1510,8 +1510,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-baki",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image_5.jpg?v=1788526735"
     },
     "9070750564520": {
@@ -1817,7 +1817,7 @@
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-azul-symbol",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-azul.png?v=1789757756"
     },
     "9496692654248": {
