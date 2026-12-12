@@ -42,7 +42,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G3",
+      "tamanhos": "P, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9483151507624": {
@@ -584,7 +584,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, G3",
+      "tamanhos": "P, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9540025221288": {
@@ -646,8 +646,8 @@
       "categoria": "freaky legacy",
       "url": "https://berzerk.com.br/products/oversized-black-season",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "XG",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/legends1.jpg?v=1782840314"
     },
     "9483151507624": {
