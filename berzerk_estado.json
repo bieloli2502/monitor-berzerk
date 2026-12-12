@@ -1565,7 +1565,7 @@
       "url": "https://berzerk.com.br/products/oversized-valkyrie",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, XG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-Oversized-Valkyrie-preta.png?v=1787949668"
     },
     "9495058809000": {
@@ -1618,8 +1618,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-eagle-spirit",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Eagle.jpg?v=1787142266"
     },
     "9437322444968": {
