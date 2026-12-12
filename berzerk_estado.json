@@ -42,7 +42,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, G3",
+      "tamanhos": "P, M, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9483151507624": {
@@ -240,7 +240,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-forever",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG, G3",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/3ce4b394-ae26-43d6-b06c-034b4c5814e7.jpg?v=1795795893"
     }
   },
@@ -584,7 +584,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, G3",
+      "tamanhos": "P, M, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9540025221288": {
@@ -962,7 +962,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-forever",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG, G3",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/3ce4b394-ae26-43d6-b06c-034b4c5814e7.jpg?v=1795795893"
     },
     "9524576452776": {
@@ -1016,7 +1016,7 @@
       "url": "https://berzerk.com.br/products/oversized-death",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/skull_atualizado.jpg?v=1785940585"
     },
     "9432192975016": {
@@ -1106,7 +1106,7 @@
       "url": "https://berzerk.com.br/products/oversized-lettering-creme",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG",
+      "tamanhos": "M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/150e4179-6473-44ad-b8ab-de4b3112389e.png?v=1794424729"
     },
     "15428354605224": {
@@ -1537,8 +1537,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-strenght-bear",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1780338904627-zteqd5.jpg?v=1780338913"
     },
     "9615435104424": {
