@@ -1150,8 +1150,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-lettering-marrom",
       "preco": "59.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MARROMF.png?v=1794424151"
     },
     "9432972427432": {
@@ -1250,7 +1250,7 @@
       "url": "https://berzerk.com.br/products/oversized-hk-goth-kitty",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, GG, XG",
+      "tamanhos": "M, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/hk_novovoovovo.png?v=1794418619"
     },
     "15442072109224": {
