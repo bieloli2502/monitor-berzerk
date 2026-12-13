@@ -1592,7 +1592,7 @@
       "url": "https://berzerk.com.br/products/short-movement-surpresa",
       "preco": "29.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/movesurpresa.jpg?v=1764039019"
     },
     "9494987374760": {
@@ -1915,8 +1915,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-dog",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/DOG1.jpg?v=1772029994"
     },
     "9204067926184": {
