@@ -132,7 +132,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9524582645928": {
@@ -1240,8 +1240,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-supresa",
       "preco": "39.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1779131826414-hy66id.png?v=1779131835"
     },
     "15442076500136": {
@@ -1475,7 +1475,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9567101157544": {
@@ -1808,7 +1808,7 @@
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-azul-symbol",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-azul.png?v=1789757756"
     },
     "9496692654248": {
