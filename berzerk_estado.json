@@ -502,8 +502,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-branca-symbol",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BFRENTE1.png?v=1790684664"
     },
     "9580734218408": {
@@ -1384,8 +1384,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-1979",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/old1.jpg_2.jpg?v=1793494366"
     },
     "15426048622760": {
