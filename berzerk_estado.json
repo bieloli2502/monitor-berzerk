@@ -32,8 +32,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-strong",
       "preco": "119.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtazul_JunkyardStrong2026.png?v=1790949551"
     },
     "9540117266600": {
@@ -42,7 +42,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "G3",
+      "tamanhos": "G, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9483151507624": {
@@ -86,8 +86,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-fluordragon",
       "preco": "74.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD22FRENTE.png?v=1786671652"
     },
     "9483145347240": {
@@ -149,8 +149,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/regata-rux-koi",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
     },
     "9473398735016": {
@@ -430,8 +430,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-shenlong-black",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790013863216-6whqu6.webp?v=1790013886"
     },
     "9635833413800": {
@@ -466,8 +466,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-lettering-off-white",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-BERZERK-OFFWHITE-NOVA_-_FRENTE_V2.png?v=1791554588"
     },
     "9625370951848": {
@@ -574,8 +574,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/regata-rux-koi",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
     },
     "9540117266600": {
@@ -584,7 +584,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "G3",
+      "tamanhos": "G, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9540025221288": {
@@ -664,8 +664,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-strong",
       "preco": "119.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtazul_JunkyardStrong2026.png?v=1790949551"
     },
     "9483144495272": {
@@ -673,8 +673,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-fluordragon",
       "preco": "74.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RUXD22FRENTE.png?v=1786671652"
     },
     "9472634880168": {
@@ -691,8 +691,8 @@
       "categoria": "PPG - MACACO LOUCO",
       "url": "https://berzerk.com.br/products/oversized-mojo-jojo",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/moojo.jpg?v=1783349190"
     },
     "9282922414248": {
@@ -700,8 +700,8 @@
       "categoria": "Poliamida Tech",
       "url": "https://berzerk.com.br/products/poliamida-tech-running-marinho-symbol",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/drytech_marinho.jpg?v=1769040941"
     },
     "9140623540392": {
@@ -754,8 +754,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-new-arnold",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtBerzerkroxoescurocomasas.png?v=1790957892"
     },
     "9635820830888": {
@@ -1060,8 +1060,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-marinho",
       "preco": "89.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CALCAAZUL_3e54a495-ed75-4437-abc5-5456f0d87288.png?v=1795784547"
     },
     "15519700123816": {
@@ -1150,8 +1150,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-lettering-marrom",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MARROMF.png?v=1794424151"
     },
     "9432972427432": {
@@ -1195,8 +1195,8 @@
       "categoria": "jersey",
       "url": "https://berzerk.com.br/products/jersey-kuromi",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kuromi1.jpg?v=1788525735"
     },
     "9572590780584": {
@@ -1250,7 +1250,7 @@
       "url": "https://berzerk.com.br/products/oversized-hk-little-kuromi",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P",
+      "tamanhos": "P, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kjurodsn.png?v=1794877476"
     },
     "15439533310120": {
@@ -1277,7 +1277,7 @@
       "url": "https://berzerk.com.br/products/oversized-hello-kitty-black",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, XG",
+      "tamanhos": "P, M, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1781552334248-ctb0uo.png?v=1781552344"
     },
     "15408235151528": {
@@ -1574,7 +1574,7 @@
       "url": "https://berzerk.com.br/products/short-movement-surpresa",
       "preco": "29.90",
       "disponivel": true,
-      "tamanhos": "P",
+      "tamanhos": "P, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/movesurpresa.jpg?v=1764039019"
     },
     "9494987374760": {
