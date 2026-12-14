@@ -394,8 +394,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/moletom-oversized-hayna",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/MOLETOMC.png?v=1795539434"
     },
     "10309285740712": {
@@ -529,8 +529,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-kurabu",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1784731773163-a4rl38_244dac95-17ae-4e5a-ad8a-856d7c67e5b8.jpg?v=1786967534"
     },
     "9567090016424": {
@@ -1915,8 +1915,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-dog",
       "preco": "99.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/DOG1.jpg?v=1772029994"
     },
     "9204067926184": {
