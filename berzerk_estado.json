@@ -32,8 +32,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-strong",
       "preco": "119.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtazul_JunkyardStrong2026.png?v=1790949551"
     },
     "9540117266600": {
@@ -42,7 +42,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "G, G3",
+      "tamanhos": "G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9483151507624": {
@@ -149,8 +149,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/regata-rux-koi",
       "preco": "79.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
     },
     "9473398735016": {
@@ -574,8 +574,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/regata-rux-koi",
       "preco": "79.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/correcao_regata_rux.jpg?v=1788527776"
     },
     "9540117266600": {
@@ -584,7 +584,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-warrior",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "G, G3",
+      "tamanhos": "G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux14COSTAS.png?v=1788460589"
     },
     "9540025221288": {
@@ -664,8 +664,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-strong",
       "preco": "119.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/T-shirtazul_JunkyardStrong2026.png?v=1790949551"
     },
     "9483144495272": {
