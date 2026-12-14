@@ -322,8 +322,8 @@
       "categoria": "Camiseta Egípcio Premium",
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-verde",
       "preco": "79.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/verde.png?v=1793643418"
     },
     "15471968223400": {
@@ -466,8 +466,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-lettering-off-white",
       "preco": "99.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-BERZERK-OFFWHITE-NOVA_-_FRENTE_V2.png?v=1791554588"
     },
     "9625370951848": {
@@ -1367,7 +1367,7 @@
       "url": "https://berzerk.com.br/products/oversized-exclusivo-preto",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/arte_redimensionada_1576x2048_1.png?v=1793557991"
     },
     "15426070544552": {
