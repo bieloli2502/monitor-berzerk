@@ -430,8 +430,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-shenlong-black",
       "preco": "69.90",
-      "disponivel": true,
-      "tamanhos": "G",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1790013863216-6whqu6.webp?v=1790013886"
     },
     "9635833413800": {
@@ -1060,8 +1060,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-marinho",
       "preco": "89.90",
-      "disponivel": true,
-      "tamanhos": "M",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CALCAAZUL_3e54a495-ed75-4437-abc5-5456f0d87288.png?v=1795784547"
     },
     "15519700123816": {
@@ -1277,7 +1277,7 @@
       "url": "https://berzerk.com.br/products/oversized-hello-kitty-black",
       "preco": "99.90",
       "disponivel": true,
-      "tamanhos": "P, M, XG",
+      "tamanhos": "P, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1781552334248-ctb0uo.png?v=1781552344"
     },
     "15408235151528": {
