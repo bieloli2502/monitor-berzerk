@@ -412,8 +412,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-signature",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/BZKBLUEFV2.png?v=1792434012"
     },
     "9635836166312": {
@@ -448,8 +448,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-symbol-off-white",
       "preco": "49.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/OFFSYMBOLF.png?v=1792669771"
     },
     "9635786916008": {
@@ -466,8 +466,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-lettering-off-white",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-BERZERK-OFFWHITE-NOVA_-_FRENTE_V2.png?v=1791554588"
     },
     "9625370951848": {
@@ -1844,7 +1844,7 @@
       "url": "https://berzerk.com.br/products/oversized-butter-over",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "XG",
+      "tamanhos": "GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/lindinha1.jpg?v=1783349084"
     },
     "9466544292008": {
@@ -1889,7 +1889,7 @@
       "url": "https://berzerk.com.br/products/camiseta-oversized-preta-berzerk-leg-day",
       "preco": "54.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Camiseta_oversized_preta_Berzerk_Leg_Day_com_estampa_de_anjinho_e_lettering_g_tico_nas_costas.jpg?v=1791556181"
     },
     "9294345961640": {
