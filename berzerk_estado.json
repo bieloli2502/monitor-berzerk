@@ -565,8 +565,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-couple",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Couple_2b6c5d0c-48dc-4840-b299-fd4543a61da0.jpg?v=1787141966"
     },
     "9540119593128": {
@@ -610,8 +610,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-stronger",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RELENTLESSC.png?v=1794918810"
     },
     "9524615807144": {
@@ -772,8 +772,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-parasyte",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/parasyte1_jpg.jpg?v=1792168743"
     },
     "9578824564904": {
@@ -1547,7 +1547,7 @@
       "url": "https://berzerk.com.br/products/oversized-valkyrie",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-Oversized-Valkyrie-preta.png?v=1787949668"
     },
     "9495058809000": {
@@ -1655,7 +1655,7 @@
       "url": "https://berzerk.com.br/products/oversized-shinimagi",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/SKULL_C_V2.png?v=1788991603"
     },
     "9524620918952": {
@@ -1771,8 +1771,8 @@
       "categoria": "Oversized",
       "url": "https://berzerk.com.br/products/oversized-memento-mori",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/memori1.jpg?v=1785551201"
     },
     "9460739866792": {
