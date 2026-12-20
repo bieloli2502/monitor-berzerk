@@ -926,7 +926,7 @@
       "url": "https://berzerk.com.br/products/oversized-rising",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/rising_jpg.jpg?v=1793494800"
     },
     "15396688232616": {
@@ -943,8 +943,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/short-dry-fit-2-em-1-compressao-preto-logo-2",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image-1793488347255.png?v=1793491817"
     },
     "9572470751400": {
@@ -1097,7 +1097,7 @@
       "url": "https://berzerk.com.br/products/oversized-archangel",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "P, G",
+      "tamanhos": "P, M",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ANJOC.png?v=1794424271"
     },
     "9437310386344": {
@@ -1277,7 +1277,7 @@
       "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-preto-symbol",
       "preco": "49.90",
       "disponivel": true,
-      "tamanhos": "P, GG",
+      "tamanhos": "P, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-preto.png?v=1789757962"
     },
     "8474240811176": {
