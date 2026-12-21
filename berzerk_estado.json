@@ -83,6 +83,204 @@
     }
   },
   "geral": {
+    "15519422841000": {
+      "titulo": "camiseta Egípcio Premium - Grafite",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-grafite",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/EGICHUMBO.png?v=1794594393"
+    },
+    "15471964094632": {
+      "titulo": "Camiseta Egípcio Premium - Off White",
+      "categoria": "Camiseta Egípcio Premium",
+      "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-off-white",
+      "preco": "79.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57.jpg?v=1793640226"
+    },
+    "9543986184360": {
+      "titulo": "Oversized - Byakko",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-byakko",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/byakkocostas.jpg?v=1787141750"
+    },
+    "9533049209000": {
+      "titulo": "Oversized - Yamato",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-yamato",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/costas_geisha.jpg?v=1788527269"
+    },
+    "9532997370024": {
+      "titulo": "Oversized - Baki",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-baki",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/image_5.jpg?v=1788526735"
+    },
+    "9532943106216": {
+      "titulo": "Oversized - Kitsune",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-kitsune",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Kitsunecostas.jpg?v=1786467574"
+    },
+    "9532937109672": {
+      "titulo": "Oversized - Gueixa",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-gueixa",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/GueixaJP.jpg?v=1787140126"
+    },
+    "9532914630824": {
+      "titulo": "Oversized - Stronger",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-stronger",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/RELENTLESSC.png?v=1794918810"
+    },
+    "9532849750184": {
+      "titulo": "Oversized -  eternal",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-eternity-v2",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Eternalcosta.png?v=1785418959"
+    },
+    "9524615807144": {
+      "titulo": "Oversized - Fight Club",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-fight-club",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/fightclubcostas.jpg?v=1787079692"
+    },
+    "9483283792040": {
+      "titulo": "Freaky Season - Legends",
+      "categoria": "freaky legacy",
+      "url": "https://berzerk.com.br/products/oversized-black-season",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/legends1.jpg?v=1782840314"
+    },
+    "9472668696744": {
+      "titulo": "Oversized - Kawaii",
+      "categoria": "Oversized",
+      "url": "https://berzerk.com.br/products/oversized-kawaii",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1781553931552-dllvbg.png?v=1781553945"
+    },
+    "9458894962856": {
+      "titulo": "Poliamida Tech Running - Cinza - Symbol",
+      "categoria": "Poliamida Tech",
+      "url": "https://berzerk.com.br/products/poliamida-tech-running-cinza-symbol",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-cinza.png?v=1789757679"
+    },
+    "9457265737896": {
+      "titulo": "Oversized -  strenght bear",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-strenght-bear",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1780338904627-zteqd5.jpg?v=1780338913"
+    },
+    "9438450745512": {
+      "titulo": "Poliamida Tech Running - Azul - Symbol",
+      "categoria": "Poliamida Tech",
+      "url": "https://berzerk.com.br/products/camiseta-poliamida-tech-running-azul-symbol",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/camiseta-poliamida-dryfit-berzerk-azul.png?v=1789757756"
+    },
+    "9432192975016": {
+      "titulo": "Oversized - Hello Kitty - Kanji (Vermelho)",
+      "categoria": "Oversized - Kitty",
+      "url": "https://berzerk.com.br/products/oversized-hello-kitty-rubro",
+      "preco": "69.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/HelloKitty-CamisaVermelhafRENTE.png?v=1778174392"
+    },
+    "9321251930280": {
+      "titulo": "Oversized - Hungry",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-hungry",
+      "preco": "89.90",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/HUNGRY1.jpg?v=1772840734"
+    },
+    "9321244098728": {
+      "titulo": "Oversized - Bear",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-bear",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/urso1.jpg?v=1772722444"
+    },
+    "9294345961640": {
+      "titulo": "Oversized - Worldwide",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-dog",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/DOG1.jpg?v=1772029994"
+    },
+    "9282922414248": {
+      "titulo": "Poliamida Tech Running - Marinho - Symbol",
+      "categoria": "Poliamida Tech",
+      "url": "https://berzerk.com.br/products/poliamida-tech-running-marinho-symbol",
+      "preco": "49.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/drytech_marinho.jpg?v=1769040941"
+    },
+    "9140623540392": {
+      "titulo": "Oversized - Shura",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/oversized-shura",
+      "preco": "59.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shura1.jpg?v=1770049509"
+    },
+    "8826165526696": {
+      "titulo": "Oversized - Zeus",
+      "categoria": "oversizeds",
+      "url": "https://berzerk.com.br/products/camiseta-oversized-berzerk-zeus",
+      "preco": "54.90",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
+      "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/zeus1_jpg.jpg?v=1793503000"
+    },
     "15471966060712": {
       "titulo": "Camiseta Egípcio Premium - Branco",
       "categoria": "Camiseta Egípcio Premium",
