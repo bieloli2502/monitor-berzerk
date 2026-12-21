@@ -6,7 +6,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-new-morning",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG, G3, G5",
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux4FRENTE.png?v=1788461098"
     },
     "9524596834472": {
@@ -24,7 +24,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-colors",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666788362-984cbl.jpg?v=1786666776"
     },
     "9567743213736": {
@@ -33,7 +33,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9524582645928": {
@@ -51,7 +51,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-shadow",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/LETTERING1_jpg.jpg?v=1781881177"
     },
     "9524576452776": {
@@ -59,8 +59,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-japan",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux2FRENTE.png?v=1788460978"
     },
     "9567100174504": {
@@ -68,8 +68,8 @@
       "categoria": "calça rux",
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "9567090016424": {
@@ -87,7 +87,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-phantom",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1788490970773-kxn22b.jpg?v=1788490971"
     },
     "15457108099240": {
@@ -96,7 +96,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-forever",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, G, GG, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/3ce4b394-ae26-43d6-b06c-034b4c5814e7.jpg?v=1795795893"
     }
   },
@@ -205,8 +205,8 @@
       "categoria": "Camiseta Egípcio Premium",
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-marinho",
       "preco": "79.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.58.jpg?v=1793640245"
     },
     "15470958805160": {
@@ -530,7 +530,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-forever",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "P, M, G, GG, XG",
+      "tamanhos": "P, M, G, GG, XG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/3ce4b394-ae26-43d6-b06c-034b4c5814e7.jpg?v=1795795893"
     },
     "9524576452776": {
@@ -538,8 +538,8 @@
       "categoria": "RUX",
       "url": "https://berzerk.com.br/products/oversized-rux-japan",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux2FRENTE.png?v=1788460978"
     },
     "9473398735016": {
@@ -548,7 +548,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-shadow",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG",
+      "tamanhos": "P, M, G, GG, G3",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/LETTERING1_jpg.jpg?v=1781881177"
     },
     "15536541270184": {
@@ -610,8 +610,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-preto",
       "preco": "89.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CalcasBerzerkPretascomLogoOval.png?v=1795785304"
     },
     "9564331147432": {
@@ -619,8 +619,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/calca-oversized-moletom-marinho",
       "preco": "89.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CALCAAZUL_3e54a495-ed75-4437-abc5-5456f0d87288.png?v=1795784547"
     },
     "15519700123816": {
@@ -736,8 +736,8 @@
       "categoria": "jersey",
       "url": "https://berzerk.com.br/products/jersey-kuromi",
       "preco": "69.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "PP, P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/kuromi1.jpg?v=1788525735"
     },
     "9572590780584": {
@@ -746,7 +746,7 @@
       "url": "https://berzerk.com.br/products/jersey-cf-hana-preta",
       "preco": "69.90",
       "disponivel": true,
-      "tamanhos": "G, GG",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/jersey-comam-frutas-hana-preta.jpg?v=1788275732"
     },
     "9567100174504": {
@@ -754,8 +754,8 @@
       "categoria": "calça rux",
       "url": "https://berzerk.com.br/products/calca-rux-moonstone",
       "preco": "119.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666703525-n9e6bc.jpg?v=1786666668"
     },
     "15442076500136": {
@@ -791,7 +791,7 @@
       "url": "https://berzerk.com.br/products/jersey-hello-kitty",
       "preco": "89.90",
       "disponivel": true,
-      "tamanhos": "PP",
+      "tamanhos": "PP, P, M, G, GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/hk1.jpg?v=1788525718"
     },
     "9472646676648": {
@@ -953,7 +953,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-5-am",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/vfinal.jpg?v=1787144027"
     },
     "9572460331176": {
@@ -971,7 +971,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-phantom",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1788490970773-kxn22b.jpg?v=1788490971"
     },
     "9567743213736": {
@@ -980,7 +980,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-shadow",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/shadoow1.jpg?v=1786710994"
     },
     "9567101157544": {
@@ -989,7 +989,7 @@
       "url": "https://berzerk.com.br/products/calca-rux-colors",
       "preco": "119.90",
       "disponivel": true,
-      "tamanhos": "P, M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/1786666788362-984cbl.jpg?v=1786666776"
     },
     "9436039610536": {
@@ -1142,7 +1142,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-off-fruits",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Off-whiteFrutas_e84e18b1-d0fd-4558-b6ab-dc7272227c6e.jpg?v=1787143510"
     },
     "9572523245736": {
@@ -1151,7 +1151,7 @@
       "url": "https://berzerk.com.br/products/oversized-cf-quem-fez-dieta-e-atleta",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Quemfezdietaeatleta.jpg?v=1787143884"
     },
     "9572463542440": {
@@ -1160,7 +1160,7 @@
       "url": "https://berzerk.com.br/products/oversized-chibi",
       "preco": "59.90",
       "disponivel": true,
-      "tamanhos": "M, G",
+      "tamanhos": "P, M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/ComamFrutasChibicostas.jpg?v=1787143156"
     },
     "9572457480360": {
@@ -1168,8 +1168,8 @@
       "categoria": "Geral",
       "url": "https://berzerk.com.br/products/oversized-cf-oakinase",
       "preco": "59.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "M, G, GG, XG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/cfoakinase.jpg?v=1787143174"
     },
     "9533042000040": {
@@ -1205,7 +1205,7 @@
       "url": "https://berzerk.com.br/products/oversized-rux-new-morning",
       "preco": "74.90",
       "disponivel": true,
-      "tamanhos": "M, G, GG, XG, G3, G5",
+      "tamanhos": "P, M, G, GG, XG, G3, G5",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/Rux4FRENTE.png?v=1788461098"
     },
     "9495176413352": {
