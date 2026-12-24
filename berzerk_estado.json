@@ -304,8 +304,8 @@
       "categoria": "oversizeds",
       "url": "https://berzerk.com.br/products/oversized-lettering-off-white",
       "preco": "54.90",
-      "disponivel": false,
-      "tamanhos": "Esgotado",
+      "disponivel": true,
+      "tamanhos": "GG",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/CAMISETA-OVERSIZED-BERZERK-OFFWHITE-NOVA_-_FRENTE_V2.png?v=1791554588"
     },
     "9625370951848": {
@@ -674,7 +674,7 @@
       "url": "https://berzerk.com.br/products/camiseta-egipcio-premium-preto",
       "preco": "79.90",
       "disponivel": true,
-      "tamanhos": "P, M",
+      "tamanhos": "P, M, G",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/WhatsAppImage2026-11-01at22.42.57_1_c8498588-34b0-429a-8e5f-0680143ab17f.jpg?v=1793640189"
     },
     "9625374163112": {
