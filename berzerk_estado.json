@@ -1060,8 +1060,8 @@
       "categoria": "Cueca 01",
       "url": "https://berzerk.com.br/products/cueca-tech-preto",
       "preco": "19.90",
-      "disponivel": true,
-      "tamanhos": "P",
+      "disponivel": false,
+      "tamanhos": "Esgotado",
       "imagem": "https://cdn.shopify.com/s/files/1/0653/3975/2616/files/cuecapreta.jpg?v=1773511529"
     }
   }
